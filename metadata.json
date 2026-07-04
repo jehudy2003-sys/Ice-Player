@@ -1,0 +1,6 @@
+{
+  "name": "Music Share",
+  "description": "Share music with friends, discover new tracks, and see what your group is listening to live!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
